@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>截图要求3 - docs目录与四个Markdown文档</title>
+<style>
+body{font-family:"Microsoft YaHei",sans-serif;background:#f5f6f8;color:#111;margin:24px}
+h1{font-size:22px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#fff;border:1px solid #ccd; border-radius:6px;padding:12px 14px;box-shadow:0 1px 3px #0001}
+.card h2{font-size:16px;margin:0 0 8px;color:#24292f}
+pre{font:13px/1.55 Consolas,"Courier New",monospace;white-space:pre-wrap;margin:0;background:#fafafa;padding:8px;border:1px solid #eee}
+.hl{outline:3px solid #e00000;background:#fff1f1;display:inline-block}
+.tree{grid-column:1/3}
+</style></head>
+<body>
+<h1>截图要求3：docs目录及四个Markdown文档（红框为班级、姓名、学号）</h1>
+<div class="grid">
+<div class="card tree"><h2>本地项目路径：C:\Users\Administrator\github-actions-lab\my-docs</h2>
+<pre>my-docs/
+├── docs/
+│   ├── index.md
+│   ├── about.md
+│   ├── guide.md
+│   └── api.md
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── mkdocs.yml
+└── README.md</pre></div>
+<div class="card"><h2>docs/index.md</h2><pre># 我的开源技术文档
+
+欢迎访问我的MkDocs静态网站。
+
+## 个人信息
+
+<span class="hl">- 班级：计算机科学与技术24计科x班
+- 姓名：XXX
+- 学号：XXXXXXXX</span>
+- 课程：开源软件开发</pre></div>
+<div class="card"><h2>docs/about.md</h2><pre># 关于本项目
+
+本项目使用MkDocs生成技术文档，并通过GitHub Actions自动部署到GitHub Pages。
+
+本网站用于记录开源软件开发课程实验过程和个人学习成果。
+
+## 个人信息
+
+<span class="hl">- 班级：计算机科学与技术24计科x班
+- 姓名：XXX
+- 学号：XXXXXXXX</span></pre></div>
+<div class="card"><h2>docs/guide.md</h2><pre># 使用指南
+
+1. 使用Markdown编写文档内容
+2. 将代码推送到GitHub的main分支
+3. GitHub Actions自动安装MkDocs并构建静态文件
+4. 构建结果自动部署到gh-pages分支
+5. 通过GitHub Pages访问部署后的网站
+
+## 个人信息
+
+<span class="hl">- 班级：计算机科学与技术24计科x班
+- 姓名：XXX
+- 学号：XXXXXXXX</span></pre></div>
+<div class="card"><h2>docs/api.md</h2><pre># API参考
+
+## 示例说明
+
+本页面用于展示项目API文档的组织方式。
+
+### 示例接口
+
+GET /api/example
+
+## 个人信息
+
+<span class="hl">- 班级：计算机科学与技术24计科x班
+- 姓名：XXX
+- 学号：XXXXXXXX</span></pre></div>
+</div>
+</body></html>
